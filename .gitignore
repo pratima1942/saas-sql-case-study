@@ -1,0 +1,5 @@
+# OS & temp files
+.DS_Store
+Thumbs.db
+*.tmp
+~$*
